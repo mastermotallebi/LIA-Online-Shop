@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="24" fill="#FAF4F1"/>
+  <ellipse cx="200" cy="278" rx="92" ry="12" fill="#E6D7D1" opacity="0.7"/>
+  <!-- Back Handle -->
+  <path d="M162 118 C162 66, 238 66, 238 118" stroke="#C89F8B" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <!-- Bag Body -->
+  <path d="M118 112 H282 L294 256 C295 264, 289 270, 281 270 H119 C111 270, 105 264, 106 256 Z" fill="#F5EAE4" stroke="#B68B78" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Quilted Diagonal Lines -->
+  <path d="M122 148 L182 270 M152 112 L232 270 M202 112 L282 270 M252 112 L290 190" stroke="#E2CDC2" stroke-width="1.5"/>
+  <path d="M278 148 L218 270 M248 112 L168 270 M198 112 L118 270 M148 112 L110 190" stroke="#E2CDC2" stroke-width="1.5"/>
+  <!-- Front Handle -->
+  <path d="M158 114 C158 60, 242 60, 242 114" stroke="#B8826E" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <!-- Satin Dusty Rose Ribbon Bow -->
+  <path d="M242 108 C222 92, 206 106, 230 116 C208 126, 224 140, 242 122 C260 140, 276 126, 254 116 C278 106, 262 92, 242 108 Z" fill="#C97C87" stroke="#9B505C" stroke-width="2"/>
+  <path d="M238 120 L226 156 L237 150 Z" fill="#B56672"/>
+  <path d="M246 120 L262 158 L250 152 Z" fill="#C97C87"/>
+  <circle cx="242" cy="115" r="6" fill="#A84C5D"/>
+  <!-- Pearl Bag Charm -->
+  <circle cx="158" cy="126" r="5" fill="#FFFDFC" stroke="#B68B78" stroke-width="1.5"/>
+  <circle cx="158" cy="138" r="4" fill="#FFFDFC" stroke="#B68B78" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="24" fill="#F9F4F2"/>
+  <ellipse cx="200" cy="276" rx="108" ry="14" fill="#E8DAD4" opacity="0.7"/>
+  <!-- Hood -->
+  <path d="M150 72 C150 42, 250 42, 250 72 L242 96 L158 96 Z" fill="#D4BEDF" stroke="#8C6E9B" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M166 76 C174 56, 226 56, 234 76 C220 92, 180 92, 166 76 Z" fill="#C1A4D0"/>
+  <!-- Left Sleeve -->
+  <path d="M138 92 L78 164 C72 172, 76 184, 86 190 L108 198 C114 200, 120 196, 124 188 L152 138 Z" fill="#DECBE8" stroke="#8C6E9B" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="74" y="176" width="38" height="16" rx="6" transform="rotate(22 74 176)" fill="#CBB3D9" stroke="#8C6E9B" stroke-width="2"/>
+  <!-- Right Sleeve -->
+  <path d="M262 92 L322 164 C328 172, 324 184, 314 190 L292 198 C286 200, 280 196, 276 188 L248 138 Z" fill="#DECBE8" stroke="#8C6E9B" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="288" y="190" width="38" height="16" rx="6" transform="rotate(-22 288 190)" fill="#CBB3D9" stroke="#8C6E9B" stroke-width="2"/>
+  <!-- Main Body -->
+  <path d="M138 92 Q200 106 262 92 L272 248 Q200 258 128 248 Z" fill="#E4D4EE" stroke="#8C6E9B" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Ribbed Hem -->
+  <rect x="128" y="238" width="144" height="20" rx="6" fill="#D1BAE0" stroke="#8C6E9B" stroke-width="2"/>
+  <!-- Kangaroo Pocket -->
+  <path d="M158 178 H242 L250 222 Q200 228 150 222 Z" fill="#D9C4E6" stroke="#8C6E9B" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Drawstrings -->
+  <path d="M186 92 C184 114, 185 130, 188 144" stroke="#F8F3F5" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M214 92 C216 114, 215 130, 212 144" stroke="#F8F3F5" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="188" cy="146" r="3" fill="#8C6E9B"/>
+  <circle cx="212" cy="146" r="3" fill="#8C6E9B"/>
+  <!-- Minimalist Heart Embroidery -->
+  <path d="M225 128 C225 124, 231 124, 231 128 C231 124, 237 124, 237 128 C237 133, 231 137, 231 137 C231 137, 225 133, 225 128 Z" fill="#A84C5D"/>
+</svg>

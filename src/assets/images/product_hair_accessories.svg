@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="24" fill="#FAF4F2"/>
+  <!-- Satin Scrunchie 1 (Rose) -->
+  <circle cx="132" cy="122" r="46" fill="#D58E97" stroke="#A35A64" stroke-width="2.2"/>
+  <circle cx="132" cy="122" r="18" fill="#FAF4F2" stroke="#A35A64" stroke-width="2"/>
+  <path d="M92 104 Q112 114 114 122 M100 148 Q116 134 120 132 M170 106 Q152 114 148 122 M162 152 Q148 136 144 132" stroke="#A35A64" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Satin Scrunchie 2 (Champagne) -->
+  <circle cx="268" cy="118" r="44" fill="#EBD8CB" stroke="#A8846E" stroke-width="2.2"/>
+  <circle cx="268" cy="118" r="17" fill="#FAF4F2" stroke="#A8846E" stroke-width="2"/>
+  <path d="M230 100 Q248 112 252 118 M236 144 Q252 130 256 128 M304 102 Q288 112 284 118 M296 146 Q284 132 280 128" stroke="#A8846E" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Velvet Satin Hair Bow Clip -->
+  <path d="M200 202 C164 176, 134 202, 180 220 C138 238, 168 262, 200 232 C232 262, 262 238, 220 220 C266 202, 236 176, 200 202 Z" fill="#B55B6A" stroke="#7F3542" stroke-width="2.2"/>
+  <path d="M193 228 L174 276 L192 268 Z" fill="#9E4857"/>
+  <path d="M207 228 L226 276 L208 268 Z" fill="#B55B6A"/>
+  <circle cx="200" cy="217" r="9" fill="#9E4857" stroke="#7F3542" stroke-width="1.8"/>
+  <!-- Pearl Accent Hairpin -->
+  <rect x="86" y="218" width="66" height="8" rx="4" fill="#C9A286"/>
+  <circle cx="96" cy="222" r="7" fill="#FFFDFB" stroke="#B68B78" stroke-width="1.5"/>
+  <circle cx="112" cy="222" r="6" fill="#FFFDFB" stroke="#B68B78" stroke-width="1.5"/>
+  <circle cx="127" cy="222" r="5" fill="#FFFDFB" stroke="#B68B78" stroke-width="1.5"/>
+</svg>

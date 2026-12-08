@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="24" fill="#FAF5F2"/>
+  <ellipse cx="200" cy="285" rx="100" ry="12" fill="#E8DAD3" opacity="0.65"/>
+  <!-- Wide-leg Linen Trousers (back/lower layer) -->
+  <path d="M148 158 H252 L268 274 H210 L200 198 L190 274 H132 Z" fill="#E8CFCB" stroke="#A67A75" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M148 158 H252 V170 H148 Z" fill="#DCBDB8" stroke="#A67A75" stroke-width="1.8"/>
+  <!-- Linen Shirt (top layer) -->
+  <path d="M158 54 L110 108 L132 128 L150 102 L144 176 Q200 184 256 176 L250 102 L268 128 L290 108 L242 54 Q200 66 158 54 Z" fill="#F4ECE6" stroke="#A67A75" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Shirt Collar & Placket -->
+  <path d="M174 54 L200 84 L226 54" fill="#FFFFFF" stroke="#A67A75" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="200" y1="84" x2="200" y2="178" stroke="#CBB6AD" stroke-width="1.8"/>
+  <!-- Buttons -->
+  <circle cx="200" cy="98" r="2.8" fill="#A67A75"/>
+  <circle cx="200" cy="118" r="2.8" fill="#A67A75"/>
+  <circle cx="200" cy="138" r="2.8" fill="#A67A75"/>
+  <circle cx="200" cy="158" r="2.8" fill="#A67A75"/>
+  <!-- Pocket -->
+  <rect x="218" y="102" width="22" height="24" rx="4" fill="#EFE4DD" stroke="#B7988D" stroke-width="1.5"/>
+</svg>

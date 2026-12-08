@@ -1,0 +1,8 @@
+{
+  "name": "لیا",
+  "description": "پیش‌نمایش فروشگاه اینترنتی لیا— فروش آنلاین انواع پوشاک زنانه و دخترانه»",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
